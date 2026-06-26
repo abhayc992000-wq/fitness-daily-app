@@ -1,0 +1,19 @@
+{
+  "name": "Daily Fitness Check",
+  "short_name": "Fitness Check",
+  "description": "Daily fitness basics, BMI, and live running tracker.",
+  "start_url": "./fitness-daily-app.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#fbfcf8",
+  "theme_color": "#17352f",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+Daily Fitness Check - phone setup
+
+Files in this folder are now a phone-installable web app package.
+
+Best way to use on phone:
+1. Upload the whole outputs folder contents to any HTTPS hosting, such as Netlify, Vercel, GitHub Pages, or your own website.
+2. Open the website link on your phone.
+3. Tap Install App if it appears, or use the browser menu and choose Add to Home Screen.
+
+Why HTTPS matters:
+Phone browsers normally require HTTPS for live GPS and installable app mode. Sending only the HTML file can open the app, but GPS running mode may be blocked.
